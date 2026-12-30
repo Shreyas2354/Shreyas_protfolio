@@ -2,6 +2,8 @@
 
 # Mudhalkar Shreyas — Portfolio 👋
 
+**🌐 [View Live Portfolio](https://shreyas2354.github.io/Shreyas_protfolio/)**
+
 ### B.Tech CSE (Data Science) '27, CMR Engineering College, Hyderabad — AI/ML projects with Python, FastAPI & Streamlit
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mudhalkar--shreyas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mudhalkar-shreyas)
